@@ -28,6 +28,8 @@ void VitoConnect::setup() {
 
     this->check_uart_settings(4800, 2, uart::UART_CONFIG_PARITY_EVEN, 8);
 
+    ESP_LOGI(TAG, "### CUSTOM WRITE BRANCH ACTIVE ###");
+
     ESP_LOGD(TAG, "Starting optolink with protocol: %s", this->protocol.c_str());
     if (this->protocol.compare("P300") == 0) {
         _optolink = new OptolinkP300(this);
