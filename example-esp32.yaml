@@ -61,3 +61,10 @@ binary_sensor:
   - platform: vitoconnect
     name: "Status Verdichter"
     address: 0x0400
+
+switch:
+  - platform: vitoconnect
+    vitoconnect_id: vitoconnect
+    name: Partybetrieb
+    address: 8963
+    
